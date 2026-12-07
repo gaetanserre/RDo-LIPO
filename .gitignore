@@ -1,0 +1,4 @@
+/.lake
+/*.egg-info
+uv.lock
+.venv

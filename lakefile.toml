@@ -1,0 +1,22 @@
+name = "RDoLIPO"
+defaultTargets = ["RDoLIPO"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+weak.linter.mathlibStandardSet = true
+
+[[lean_lib]]
+name = "RDoLIPO"
+
+[[require]]
+name = "nerodia"
+scope = "leanprover"
+rev = "master"
+
+[[require]]
+name = "randomdo"
+git = "https://github.com/LeanMachineLearning/RandomDo/"
+rev = "rebuild-scaffold-wp-pair"

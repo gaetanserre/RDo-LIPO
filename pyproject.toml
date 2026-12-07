@@ -1,0 +1,35 @@
+[project]
+# The project name need not match anything
+name = "lipo"
+version = "1.0.0"
+requires-python = ">=3.14"
+
+[build-system]
+requires = ["setuptools", "setuptools-lean"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+# setuptools-lean will generate a Python package for us.
+# Without this field, setuptools may assume Lean libraries are Python packages.
+# Python packages of your own can be added to this list.
+packages = []
+
+[[tool.setuptools-lean.ext-modules]]
+lean-module = "RDoLIPO.Python"
+
+[tool.uv]
+# uv caches the built package and rebuilds it only when one of these files changes. By default it
+# watches `pyproject.toml` alone, so a change to the Lean code would keep the old compiled module.
+cache-keys = [
+  { file = "pyproject.toml" },
+  { file = "lakefile.toml" },
+  { file = "lake-manifest.json" },
+  { file = "lean-toolchain" },
+  { file = "RDoLIPO/**/*.lean" },
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+]
