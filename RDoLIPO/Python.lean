@@ -5,7 +5,7 @@ Authors: Gaëtan Serré
 -/
 module
 
-public import RDoLIPO.Basic
+public import RDoLIPO.LIPO
 public import RDoLIPO.VariatesPyIO
 
 /-!

@@ -2,7 +2,7 @@
 
 Write a randomized algorithm once in Lean, then prove, run and ship it. LIPO is only the example.
 
-With [RandomDo](https://github.com/LeanMachineLearning/RandomDo), `LIPO.lipoM` is a single `rdo`
+With [RandomDo](https://github.com/LeanMachineLearning/RandomDo), `LIPO.lipo` is a single `rdo`
 program, polymorphic in the monad. Its readings are the following.
 
 * `m := Measure` gives its law, on which to prove its properties (coming).
