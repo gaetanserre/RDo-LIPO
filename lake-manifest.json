@@ -5,7 +5,7 @@
    "type": "git",
    "subDir": null,
    "scope": "",
-   "rev": "40b27d365c462578024f1a140dcc56a3410b9868",
+   "rev": "88268f8a8bd8ba0ee7cf9863528d490f34be2346",
    "name": "randomdo",
    "manifestFile": "lake-manifest.json",
    "inputRev": "rebuild-scaffold-wp-pair",
@@ -131,6 +131,6 @@
    "inputRev": "v4.37.0-rc1",
    "inherited": true,
    "configFile": "lakefile.toml"}],
- "name": "LIPO",
+ "name": "RDoLIPO",
  "lakeDir": ".lake",
  "fixedToolchain": false}

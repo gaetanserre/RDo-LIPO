@@ -61,7 +61,7 @@ OUT = Path(__file__).parent / "assets"
 def style():
     plt.rcParams.update(
         {
-            "font.family": ["Fira Sans", "Adwaita Sans", "DejaVu Sans"],
+            "font.family": ["SF Pro Display"],
             "mathtext.fontset": "cm",
             "font.size": 10.5,
             "text.color": INK,
